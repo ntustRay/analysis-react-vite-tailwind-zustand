@@ -77,7 +77,7 @@ const WeatherPage = () => {
           value={city}
           onChange={(e) => setCity(e.target.value)}
           onClick={() => setInputError(pre => pre.filter(i => i !== 'city'))}
-          className={['mc-field', "w-[132px] h-10 flex-shrink-0 rounded border-[1px] p-2 mr-[14px] " + (city && "border-themeBlue ") + getInputStyle('city')].filter(Boolean).join(' ')}
+          className={"mc-field w-[132px] h-10 flex-shrink-0 rounded border-[1px] p-2 mr-[14px] " + (city && "border-themeBlue ") + getInputStyle('city')}
         />
         <div className="mr-[14px]">Country</div>
         <input
@@ -86,9 +86,9 @@ const WeatherPage = () => {
           value={country}
           onChange={(e) => setCountry(e.target.value)}
           onClick={() => setInputError(pre => pre.filter(i => i !== 'country'))}
-          className={['mc-field', "w-[132px] h-10 flex-shrink-0 rounded border-[1px] p-2 mr-[14px] " + (country && "border-themeBlue ") + getInputStyle('country')].filter(Boolean).join(' ')}
+          className={"mc-field w-[132px] h-10 flex-shrink-0 rounded border-[1px] p-2 mr-[14px] " + (country && "border-themeBlue ") + getInputStyle('country')}
         />
-        <button onClick={handleFetchWeather} className={['mc-button', "flex justify-center items-center bg-themeBlue text-white w-[138px] h-10 flex-shrink-0 rounded "].filter(Boolean).join(' ')}>
+        <button onClick={handleFetchWeather} className={"mc-button bg-themeBlue text-white w-[138px] h-10 flex-shrink-0 rounded "}>
           Search
         </button>
       </div>
